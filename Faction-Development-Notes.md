@@ -1,1 +1,20 @@
-WRITE YOUR IDEAS FOR FACTIONS! :D :P
+# AEA
+
+
+# BGC
+
+
+# EKE
+
+
+# GET
+
+
+# TRTL
+
+
+# TZP
+
+
+# Neutrals
+
