@@ -1,4 +1,4 @@
-# AEA ()
+# AEA (Default Faction)
 
 
 # BGC (Black Guard Corporation)
