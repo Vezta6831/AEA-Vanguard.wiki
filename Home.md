@@ -1,4 +1,4 @@
 Welcome to the AEA-Vanguard wiki! 
 
-== Table of Contents ==
-[[General Development Notes]]
+TABLE OF CONTENTS
+1. [[General Development Notes]]
