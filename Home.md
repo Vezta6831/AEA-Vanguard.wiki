@@ -4,4 +4,3 @@ This is where all of our notes for the development of the mod are stored, feel f
 TABLE OF CONTENTS
 1. [[General Development Notes]]
 2. [[Faction Development Notes]]
-3. [[Unit Development Notes]]
