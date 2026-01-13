@@ -1,19 +1,19 @@
-# AEA
+# AEA ()
 
 
-# BGC
+# BGC (Black Guard Corporation)
 
 
-# EKE
+# EKE (EK Engineering)
 
 
-# GET
+# GET (Bugs)
 
 
-# TRTL
+# TRTL (Turtle Faction)
 
 
-# TZP
+# TZP (Starcraft: Terran, Zerg, Protoss)
 
 
 # Neutrals
