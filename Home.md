@@ -1,4 +1,4 @@
-Welcome to the AEA-Vanguard Wiki! 
+Welcome to the AEA-Vanguard Wiki!
 This is where all of our notes for the development of the mod are stored. 
 
 TABLE OF CONTENTS
